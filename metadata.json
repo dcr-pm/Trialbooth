@@ -1,0 +1,7 @@
+{
+  "name": "TrialBooth",
+  "description": "A virtual try-on application that allows users to see how clothing items look on them by uploading a photo of themselves and an image of the clothing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
